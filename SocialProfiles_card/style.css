@@ -1,0 +1,60 @@
+body {
+  background-color: rgb(55, 43, 52);
+  font-family: Arial;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+}
+
+.profile-card {
+  background-color: rgb(84, 49, 98);
+  color: white;
+
+  width: 300px;
+  padding: 20px;
+
+  text-align: center;
+  border-radius: 10px;
+}
+
+.profile-image {
+  width: 105px;
+  height: 105px;
+
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+.role {
+  color: lightblue;
+  font-size: 14px;
+}
+
+.description {
+  color: white;
+  font-size: 14px;
+}
+
+.social_links {
+  margin-top: 20px;
+}
+
+.social_links a {
+  display: block;
+  background-color: gray;
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.social_links a:hover {
+  background-color: rgb(159, 116, 138);
+}
